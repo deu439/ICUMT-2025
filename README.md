@@ -1,9 +1,10 @@
 # Classification of Mineral Phases in Unpolished Samples Using a Transformer Neural Network
 This is the official repository that hosts the code to the ICUMT 2025 paper "Classification of Mineral Phases in 
-Unpolished Samples Using a Transformer Neural Network". 
+Unpolished Samples Using a Transformer Neural Network".  Preprint of the article is available in the repository root.
 
 The implementation is based on [PyTorch](https://pytorch.org), and we use [Sacred](https://sacred.readthedocs.io)
 to keep track of hyperparameter settings and to log metrics and loss values.
+
 
 ***Warning: We are not able to share the real data that was used in the paper due to their confidentiality. Replicating the 
 results in Table II is thus not strictly possible.***
@@ -13,11 +14,14 @@ results in Table II is thus not strictly possible.***
 ## Directory structure
 - checkpoints: Pretrained checkpoints of the UNet, ResNet3D and Transformer.
 - configs: Json configuration files that contain training hyperparameters and dataset options.
-- datasets: Implementation of custom datasets.
+- data: Synthetic data samples.
+- datasets: Implementation of custom PyTorch datasets.
 - losses: Implementation of loss functions.
 - models: Implementation of neural network models.
-- outputs: Checkpoints are saved here.
-- 
+- trainer: Implementation of trainers.
+- utils: Some auxiliary functions.
+- train.py: The main training script.
+
 ## How to use the code
 ### Prepare environment
 Install the required packages
