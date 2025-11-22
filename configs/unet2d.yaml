@@ -34,7 +34,7 @@ trainer:
 
 data:
   sum_regions: True
-  elements: None
+  elements: ~
 
 augmentation:
   contamination: 0.01
