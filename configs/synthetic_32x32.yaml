@@ -1,0 +1,89 @@
+data:
+  concatenate_valid: False
+  samples:
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_2.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_3.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_4.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_5.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_6.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_7.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_8.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_9.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_11.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_12.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_14.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_15.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_16.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_17.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_18.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: train
+    # Validation
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_1.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: valid
+    - type: hdf5_spectra
+      data_path: data/SDD_0+180deg/outputs_10.h5
+      patch_size: [32, 32]
+      stride: [32, 32]
+      split: valid

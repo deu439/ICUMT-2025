@@ -1,0 +1,43 @@
+model:
+  type: unet
+  num_channels: 74
+
+loss:
+  type: cross_entropy
+
+trainer:
+  type: spectra
+  phases_xml: ./datasets/Quartz_sand_forensic_test_pisky.xml
+  predict_composition: False
+  batch_size: 8
+  epoch_num: 300
+  epoch_size: 1000
+  workers: 0
+  valid_size: 0
+  val_freq: 1
+  lr_decay_start_epoch: 300
+  lr_decay_factor: 0.95
+  pretrained_model: ~
+  bias_decay: 0
+  weight_decay: 1.0e-06
+  optim: adam
+  lr: 1.0e-03
+  momentum: 0.9
+  beta: 0.999
+  n_gpu_use: 1
+  record_freq: 1
+  print_freq: 1
+  save_iter: 10
+  shuffle: True
+  labels: [3,4,8,9,17,18,19,23,24,25,29,30,31,32,34,35,36,38,39,40,41,42,44,45,46,47,48,49,50,51,53,54,56,57,60,61,62,63,64,65,66,67,68,69,70,71,72,73,75,77,78,79,80,81,82,83,84,85,86,87,88,89,90,93,94,95,96,97,98,99,101,102]
+  evaluate_labels: []
+
+data:
+  sum_regions: True
+  elements: None
+
+augmentation:
+  contamination: 0.01
+  resample: True
+  flip: True
+  sumpeaks: 0.0
